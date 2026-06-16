@@ -3,8 +3,9 @@ export const creator = {
   role: "UGC Creator & Brand Storyteller",
   intro:
     "I create authentic, high-converting content that helps brands connect with their audience.",
-  // Headshot lives in /public — see photo path below. Swap freely.
-  photo: "/bhishika.jpg",
+  // Headshot lives in /public. Prefix with the base path so the raw <img>
+  // resolves correctly when served from a GitHub Pages subpath (/ugc2/).
+  photo: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/bhishika.jpg`,
   email: "hello@bhishikadoolub.com",
   calendly: "https://cal.com/bhishikadoolub",
   socials: {
